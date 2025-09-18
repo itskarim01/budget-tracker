@@ -1,12 +1,50 @@
-# React + Vite
+# Nairacoin Budget Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, user-friendly web application for tracking your income, expenses, and balance. Built with React, Vite, and Tailwind CSS.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Add Transactions:** Log income and expenses with categories and amounts.
+- **Dashboard:** View total income, expenses, and balance at a glance.
+- **Hide/Show Amounts:** Toggle visibility of financial amounts for privacy, with preference saved.
+- **Recent Transactions:** See a list of your most recent transactions and delete them if needed.
+- **Persistent Data:** All transactions and preferences are saved in your browser (localStorage).
+- **Responsive Design:** Works well on desktop and mobile devices.
+- **Modal Form:** Add Transaction form appears as a centered modal with a dark overlay for focus.
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **React 19**
+- **Vite** (for fast development)
+- **Tailwind CSS** (utility-first styling)
+- **FontAwesome** (icons)
+
+## Getting Started
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+2. **Run the app locally:**
+   ```bash
+   npm run dev
+   ```
+3. **Build for production:**
+   ```bash
+   npm run build
+   ```
+
+## Project Structure
+
+- `src/App.jsx` — Main app layout and modal logic
+- `src/components/Dashboard.jsx` — Summary of income, expenses, and balance
+- `src/components/AddTransaction.jsx` — Modal form for adding transactions
+- `src/components/Transactions.jsx` — List and delete transactions
+- `src/context/budgetContext.jsx` — Context for global state and localStorage sync
+
+## Customization
+- Edit categories in `AddTransaction.jsx` as needed.
+- Styling is handled with Tailwind CSS classes.
+
+## License
+This project is for educational and personal use.
